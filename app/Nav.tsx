@@ -9,6 +9,8 @@ const links = [
   { label: 'Services', href: '/services' },
   { label: 'Housing', href: '/housing' },
   { label: 'About', href: '/about' },
+  { label: 'FAQ', href: '/faq' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 export default function Nav() {
@@ -24,6 +26,25 @@ export default function Nav() {
 
   useEffect(() => {
     setOpen(false)
+    const nodes = document.querySelectorAll('[data-animate]:not(.animate-in)')
+    if (!nodes.length) return
+    if (typeof IntersectionObserver === 'undefined') {
+      nodes.forEach((el) => el.classList.add('animate-in'))
+      return
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animate-in')
+            observer.unobserve(entry.target)
+          }
+        })
+      },
+      { threshold: 0.05, rootMargin: '0px 0px -20px 0px' }
+    )
+    nodes.forEach((el) => observer.observe(el))
+    return () => observer.disconnect()
   }, [pathname])
 
   return (

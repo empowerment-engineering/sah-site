@@ -98,8 +98,103 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      {/* Clinical Workflow, Insurance & Electronic Prescribing */}
+      <section className="py-24 bg-navy-light border-y border-navy-border">
+        <div className="section-container">
+          <div className="max-w-3xl mb-14">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="gradient-line" />
+              <span className="section-label">Care Model, Insurance &amp; Prescribing</span>
+            </div>
+            <h2 className="section-title text-white mb-4">
+              Built for patients.{' '}
+              <span className="text-blue-electric">Transparent by design.</span>
+            </h2>
+            <p className="section-body">
+              State of the Art Healing LLC is a licensed outpatient and residential behavioral
+              health and substance use disorder treatment clinic serving adults across New Mexico.
+              Our internal electronic health record platform (MMGM) is used exclusively by our
+              licensed clinicians and authorized care team members to coordinate clinical visits,
+              medication management, housing, and recovery care.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div className="card">
+              <div className="text-3xl mb-4">💳</div>
+              <h3 className="text-white font-bold text-xl mb-3">Payment &amp; Insurance</h3>
+              <p className="text-gray-400 text-sm leading-relaxed mb-3">
+                State of the Art Healing accepts and bills health insurance — including New Mexico
+                Medicaid and participating managed care plans — at the time of provider visits. Our
+                admissions and billing staff verify eligibility and process claims directly on
+                behalf of covered patients.
+              </p>
+              <p className="text-gray-400 text-sm leading-relaxed">
+                Cash-pay and self-pay arrangements are also accommodated when applicable. Call{' '}
+                <a href="tel:+15052060288" className="text-blue-electric hover:underline">(505) 206-0288</a>{' '}
+                to verify coverage before your visit.
+              </p>
+            </div>
+
+            <div className="card">
+              <div className="text-3xl mb-4">🩺</div>
+              <h3 className="text-white font-bold text-xl mb-3">Integrated Electronic Prescribing</h3>
+              <p className="text-gray-400 text-sm leading-relaxed mb-3">
+                Our licensed prescribers (MD, DO, NP, PA) use integrated electronic prescribing
+                directly inside our clinical EHR workflow to transmit new and renewal prescriptions
+                securely to participating retail, specialty, and mail-order pharmacies nationwide.
+              </p>
+              <p className="text-gray-400 text-sm leading-relaxed">
+                Within the visit workflow, prescribers also review patient medication history,
+                verify real-time prescription benefit coverage, and respond electronically to
+                pharmacy refill and medication-change requests.
+              </p>
+            </div>
+
+            <div className="card">
+              <div className="text-3xl mb-4">⚖️</div>
+              <h3 className="text-white font-bold text-xl mb-3">Prescriber &amp; Patient Choice</h3>
+              <ul className="space-y-3 text-gray-400 text-sm leading-relaxed">
+                <li>
+                  <strong className="text-white">Prescriber Choice of Medication:</strong>{' '}
+                  Licensed clinicians retain full, independent clinical judgment over every
+                  medication selection, dosage, and therapeutic alternative based strictly on
+                  medical necessity and each patient&apos;s care plan.
+                </li>
+                <li>
+                  <strong className="text-white">Patient Choice of Pharmacy:</strong>{' '}
+                  Patients freely choose their preferred retail or mail-order pharmacy at intake
+                  and may change their chosen pharmacy with our care team at every visit.
+                </li>
+              </ul>
+            </div>
+
+            <div className="card">
+              <div className="text-3xl mb-4">🏪</div>
+              <h3 className="text-white font-bold text-xl mb-3">Pharmacy &amp; Industry Independence</h3>
+              <p className="text-gray-400 text-sm leading-relaxed mb-3">
+                Our prescribing workflow connects openly to participating retail and mail-order
+                pharmacies nationwide so patients can fill prescriptions wherever it is most
+                convenient and accessible.
+              </p>
+              <p className="text-gray-400 text-sm leading-relaxed">
+                State of the Art Healing has no exclusive pharmacy arrangements, no financial
+                relationships or steerage agreements with pharmaceutical manufacturers, and never
+                directs patients toward a single pharmacy or drug manufacturer.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-10 flex flex-wrap gap-4">
+            <Link href="/faq" className="btn-outline">Read Frequently Asked Questions</Link>
+            <Link href="/privacy" className="btn-outline">Privacy Policy (HIPAA &amp; Part 2)</Link>
+            <Link href="/contact" className="btn-outline">Contact Clinic</Link>
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
-      <section className="py-24 bg-navy-light">
+      <section className="py-24">
         <div className="section-container text-center">
           <h2 className="section-title text-white mb-6 max-w-3xl mx-auto">
             Ready to make a referral?{' '}
