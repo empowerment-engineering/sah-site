@@ -31,7 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* ── Footer ── */}
         <footer className="bg-navy border-t border-navy-border">
           <div className="section-container py-16">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
               {/* Brand */}
               <div>
                 <div className="text-white font-black text-xl mb-2">SAH</div>
@@ -60,21 +60,43 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 </div>
               </div>
 
+              {/* Resources & Legal */}
+              <div>
+                <div className="text-gray-400 text-xs font-bold uppercase tracking-widest mb-4">Resources &amp; Legal</div>
+                <div className="space-y-2">
+                  {[
+                    { label: 'FAQ', href: '/faq' },
+                    { label: 'Contact Us', href: '/contact' },
+                    { label: 'Privacy Policy', href: '/privacy' },
+                    { label: 'Terms & Conditions', href: '/terms' },
+                  ].map((link) => (
+                    <Link key={link.href} href={link.href} className="block text-gray-400 text-sm hover:text-blue-electric transition-colors">
+                      {link.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
               {/* Contact */}
               <div>
                 <div className="text-gray-400 text-xs font-bold uppercase tracking-widest mb-4">Contact</div>
                 <div className="space-y-2 text-sm">
                   <a href="tel:+15052060288" className="block text-gray-400 hover:text-blue-electric transition-colors">(505) 206-0288</a>
                   <a href="mailto:support@sotahealing.com" className="block text-gray-400 hover:text-blue-electric transition-colors">support@sotahealing.com</a>
-                  <p className="text-gray-500">5509 & 5511 Central Ave NW<br />Albuquerque, NM 87105</p>
+                  <p className="text-gray-500">5509 &amp; 5511 Central Ave NW<br />Albuquerque, NM 87105</p>
+                  <p className="text-gray-600 text-xs">Mon–Fri 8:00 AM–5:00 PM MST</p>
                 </div>
               </div>
             </div>
 
             <div className="border-t border-navy-border mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-              <p className="text-gray-600 text-xs">
-                © {new Date().getFullYear()} State of the Art Healing LLC. All rights reserved.
-              </p>
+              <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-4 gap-y-2 text-xs text-gray-600">
+                <span>© {new Date().getFullYear()} State of the Art Healing LLC. All rights reserved.</span>
+                <Link href="/privacy" className="text-gray-500 hover:text-blue-electric transition-colors">Privacy Policy</Link>
+                <Link href="/terms" className="text-gray-500 hover:text-blue-electric transition-colors">Terms &amp; Conditions</Link>
+                <Link href="/faq" className="text-gray-500 hover:text-blue-electric transition-colors">FAQ</Link>
+                <Link href="/contact" className="text-gray-500 hover:text-blue-electric transition-colors">Contact</Link>
+              </div>
               <p className="text-gray-600 text-xs text-center md:text-right">
                 If this is a mental health emergency, call <a href="tel:988" className="text-blue-electric hover:underline">988</a> or go to your nearest emergency room.
               </p>

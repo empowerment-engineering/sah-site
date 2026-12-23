@@ -279,6 +279,29 @@ export default function AboutPage() {
               </div>
             ))}
           </div>
+
+          {/* Operating Model & Clinical Standards */}
+          <div className="max-w-4xl mx-auto mt-14 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="card">
+              <h3 className="text-white font-bold text-lg mb-3">Who We Serve &amp; Insurance</h3>
+              <p className="text-gray-400 text-sm leading-relaxed">
+                SAH serves adults across New Mexico seeking outpatient behavioral health care,
+                intensive outpatient therapy, adult residential treatment, medication management,
+                peer support, and structured recovery housing. We accept and bill New Mexico
+                Medicaid and participating insurance plans at clinical visits, and offer self-pay
+                options when applicable.
+              </p>
+            </div>
+            <div className="card">
+              <h3 className="text-white font-bold text-lg mb-3">Clinical Platform &amp; Prescribing Independence</h3>
+              <p className="text-gray-400 text-sm leading-relaxed">
+                Our internal EHR platform (MMGM) supports licensed clinicians with integrated
+                electronic prescribing to participating retail and mail-order pharmacies nationwide.
+                Clinicians maintain full independent judgment over medication choices, and patients
+                freely select their preferred pharmacy at every visit with zero vendor steerage.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -292,6 +315,7 @@ export default function AboutPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/referrals" className="btn-primary">Refer a Client</Link>
             <Link href="/services" className="btn-outline">View Our Services</Link>
+            <Link href="/contact" className="btn-outline">Contact Us</Link>
           </div>
         </div>
       </section>
